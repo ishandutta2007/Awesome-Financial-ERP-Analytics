@@ -44,65 +44,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Fusion ERP Analytics](https://oracle.com)**  
-
-  Pre-built cloud financial and ERP analytics application built on Oracle Analytics Cloud featuring pre-packaged General Ledger, Payables, Receivables, Procurement, and Project KPIs.
-
-
-
-- **[Workday Prism Analytics](https://workday.com)**  
-
-  Self-service enterprise data hub and analytics platform uniting external ERP, POS, and operational datasets directly with Workday Financial Management and HCM data under one security model.
-
-
-
-- **[BlackLine](https://blackline.com)**  
-
-  Market-leading financial close and account reconciliation SaaS offering real-time close progress analytics, high-volume transaction matching, and balance sheet risk intelligence.
-
-
-
-- **[Planful](https://planful.com)**  
-
-  Cloud Financial Performance Management (FPM) platform automating financial consolidation, rolling forecasts, cash-flow analytics, and executive management reporting.
-
-
-
-- **[Anaplan](https://anaplan.com)**  
-
-  Cloud-native Connected Planning platform powered by the in-memory Hyperblock engine linking financial, supply chain, workforce, and sales capacity analytics in real time.
-
-
-
-- **[OneStream](https://onestream.com)**  
-
-  Unified Corporate Performance Management (CPM) platform built on Extensible Dimensionality uniting financial consolidation, close management, planning, and embedded financial analytics.
-
-
-
-- **[Cube Cloud](https://cube.dev)**  
-
-  Universal semantic layer and FP&A analytics hub featuring native Excel and Google Sheets add-ins (`Cube for Excel`) that sync governed ERP warehouse metrics bi-directionally.
-
-
-
-- **[Mosaic (Strategic Finance / HiBob FP&A)](https://mosaic.tech)**  
-
-  Strategic finance analytics platform connecting ERP, CRM, HRIS, and billing data in real time to automate SaaS metrics, headcount analytics, and dynamic cash-flow forecasting.
-
-
-
-- **[Jirav](https://jirav.com)**  
-
-  All-in-one FP&A and financial analytics software built for SMBs and mid-market firms uniting driver-based financial modeling, workforce planning, and executive KPI scorecards.
-
-
-
-- **[Incorta](https://incorta.com)**  
-
-  Direct Data Platform engineered for complex ERP analytics (Oracle EBS, SAP, NetSuite, Salesforce) using Direct Data Mapping to query unflattened operational tables at in-memory speed without star-schema ETL.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Oracle Fusion ERP Analytics](https://oracle.com)** | Pre-built cloud financial and ERP analytics application built on Oracle Analytics Cloud featuring pre-packaged General Ledger, Payables, Receivables, Procurement, and Project KPIs. | From ~$175–$625/user/month (core Fusion Cloud ERP modules; analytics licensed separately) | No self-serve free tier; 10-day guided *AI & Analytics Innovation Sprint* for existing customers (up to 10 prebuilt metrics, 10 users) | ~$67.36B FY26 revenue |
+| **[Workday Prism Analytics](https://workday.com)** | Self-service enterprise data hub and analytics platform uniting external ERP, POS, and operational datasets directly with Workday Financial Management and HCM data under one security model. | Enterprise add-on module; custom quote based on worker count & data volume (avg. ~18% negotiated discount off list) | No free tier or public free trial; requires an active enterprise contract & provisioned sandbox | ~$9.55B FY26 revenue ($45B–$55B market cap) |
+| **[Anaplan](https://anaplan.com)** | Cloud-native Connected Planning platform powered by the in-memory Hyperblock engine linking financial, supply chain, workforce, and sales capacity analytics in real time. | From ~$30,000–$50,000/year (entry-level team/use case; median ~$100,000–$115,000/year) | No public commercial free trial; temporary workspace trials only via *Anaplan Academy* L1/L2 certification | $1B+ ARR ($11B buyout valuation) |
+| **[BlackLine](https://blackline.com)** | Market-leading financial close and account reconciliation SaaS offering real-time close progress analytics, high-volume transaction matching, and balance sheet risk intelligence. | From ~$17,500/year (entry-level; median ~$34,000–$77,000+/year; setup $40k–$120k+) | No free tier or free trial; evaluation via scheduled sales demo and custom PoC only | ~$747M TTM revenue ($1.41B market cap) |
+| **[OneStream](https://onestream.com)** | Unified Corporate Performance Management (CPM) platform built on Extensible Dimensionality uniting financial consolidation, close management, planning, and embedded financial analytics. | From ~$50,000–$100,000/year (entry-level; typical enterprise $150,000–$300,000+/year) | No free tier or free trial; access via scheduled demo and guided PoC only | ~$602M FY25 revenue ($6.4B acquisition valuation) |
+| **[Planful](https://planful.com)** | Cloud Financial Performance Management (FPM) platform automating financial consolidation, rolling forecasts, cash-flow analytics, and executive management reporting. | From ~$15,000–$19,000/year (entry-level; median ~$42,700/year) | No free tier or free trial; evaluation via scheduled product demo and custom scoping only | ~$140M–$145M est. annual revenue (PE-backed) |
+| **[Incorta](https://incorta.com)** | Direct Data Platform engineered for complex ERP analytics (Oracle EBS, SAP, NetSuite, Salesforce) using Direct Data Mapping to query unflattened operational tables at in-memory speed without star-schema ETL. | From ~$100,000–$300,000+/year (base cloud production environment) | Targeted event/rollout trials (e.g., 20,000 free Incorta credits); otherwise demo/PoC via sales | ~$30M–$57M est. ARR (~$500M est. valuation) |
+| **[Mosaic (HiBob FP&A)](https://mosaic.tech)** | Strategic finance analytics platform connecting ERP, CRM, HRIS, and billing data in real time to automate SaaS metrics, headcount analytics, and dynamic cash-flow forecasting. | Sold as *Bob Finance* via HiBob; custom quote based on headcount & HR/Finance bundle | No free tier or self-serve free trial; requires sales demo and scoping | Private (acquired by HiBob Feb 2025) |
+| **[Cube Cloud](https://cube.dev)** | Universal semantic layer and FP&A analytics hub featuring native Excel and Google Sheets add-ins (`Cube for Excel`) that sync governed ERP warehouse metrics bi-directionally. | Starter from $40/dev/month + ~$0.10/CCU ($99/month minimum); Premium $80/dev/month | Free forever tier: $0 for up to 2 single-instance deployments, 1,000 queries/day, 1 API instance, 2 Cube Store workers | ~$7.9M est. ARR ($46.7M raised) |
+| **[Jirav](https://jirav.com)** | All-in-one FP&A and financial analytics software built for SMBs and mid-market firms uniting driver-based financial modeling, workforce planning, and executive KPI scorecards. | Direct Starter from ~$10,000/year (Pro ~$15,000/year); Accounting firms from $50/month | No free tier or self-serve free trial; requires guided demo and onboarding | Multi-million est. ARR ($33.6M raised) |
 
 
 
